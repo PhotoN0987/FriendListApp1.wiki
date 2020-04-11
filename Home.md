@@ -52,7 +52,7 @@ document.body.innerHTML = helloWorld.greet();
 下記コマンドを実行して、index.jsが作成されたらOK
 
 ```bash
-/node_modules/.bin/tsc src/index.ts
+./node_modules/.bin/tsc src/index.ts
 ```
 
 作成されたindex.jsをdistフォルダに移動して、動作を確認してみよう。
@@ -85,4 +85,3 @@ npm run watch
 
 # 終了するときは「control+C」キー（Macの場合）
 ```
-
